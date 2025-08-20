@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTRATION</title>
+</head>
+<body>
+    <H1> REGISTRATION FORM</H1>
+    <FORM action=""><B>Name</B></FORM>
+    <label for="">first</label>
+    <input type="text">
+    <label for="">last</label>
+    <input type="text">
+    <H1>D.O.B</H1>
+    <INPUT TYPE="DATE">
+    <br>
+
+    <h1> expected year of graduation</h1>
+    <input type="text">
+    <br>
+    
+    <h1>Address</h1>
+    <label for="">street address1</label>
+    <br>
+    <input type="text">
+    <br>
+    <label for="">street address2</label>
+    <br>
+    <input type="text">
+    <br>
+    <h1>city</h1>
+     <select name="" id="">
+            <option value="">goa</option>
+            <option value="">vns</option>
+            <option value="">delhi</option>
+            <option value="">mumbai</option>
+            </select>
+            
+            <BR>
+        <TEXTAREA NAME="FEEDBACK" PLACEHOLDER="FEEDBACK">FEEDBACK</TEXTAREA> 
+        <BR>
+
+</body>
+</html>
